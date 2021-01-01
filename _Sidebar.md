@@ -1,1 +1,3 @@
-This is a sidebar
+# Pages
+
+- [Home](home)
